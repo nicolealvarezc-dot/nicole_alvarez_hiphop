@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Publicación | CYPHER</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+    
+        <nav class="navigation">
+            <a href="../index.html">Inicio</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="../index.html#map">Mapa</a>
+        </nav>
+    
+        <div class="logo">
+            <h1>CYPHER</h1>
+        </div>
+    
+
+        <div class="header-actions">
+
+            <div class="publish-menu">
+        
+                <button class="publish-button" type="button"
+                        aria-expanded="false">
+                    + Publicar
+                </button>
+        
+                <div class="publish-dropdown">
+        
+                    <a href="registro-evento.html">
+                        <span>+</span>
+                        Publicar evento
+                    </a>
+        
+                    <a href="publicar.html">
+                        <span>+</span>
+                        Compartir fotografía
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+            <div class="user-access">
+                <a href="cuenta.html">Iniciar sesión</a>
+            </div>
+        
+        </div>
+    
+    </header>
+
+
+    <main>
+
+        <section class="publication-viewer">
+
+            <div class="publication-image">
+
+                <img
+                    id="publication-main-image"
+                    src="../assets/images/memoria1.jpg"
+                    alt="Fotografía de una sesión de Breaking"
+                >
+
+            </div>
+
+
+            <div class="publication-information">
+
+                <div class="publication-author">
+
+                    <img
+                        id="publication-author-photo"
+                        src="../assets/images/perfil1.jpg"
+                        alt="Foto de perfil del autor"
+                    >
+
+                    <div>
+                        <h2 id="publication-author-name">Alex</h2>
+                        <span id="publication-author-username">@alex_bboy</span>
+                    </div>
+                </div>
+
+
+                <div class="publication-description">
+
+                    <p id="publication-description-text">
+                        Compartiendo una tarde de Breaking junto a la comunidad.
+                    </p>
+
+                </div>
+
+
+                <div class="publication-data">
+
+                    <div class="publication-data-item">
+
+                        <span>UBICACIÓN</span>
+
+                        <p id="publication-location">Plaza San Francisco, La Paz</p>
+
+                    </div>
+
+
+                    <div class="publication-data-item">
+
+                        <span>ZONA</span>
+
+                        <p id="publication-zone">Centro</p>
+
+                    </div>
+
+
+                    <div class="publication-data-item">
+
+                        <span>FECHA</span>
+
+                        <p id="publication-date">01 de diciembre de 2026</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="related-publications">
+
+            <div class="section-header">
+
+                <h2>OTRAS MEMORIAS</h2>
+
+                <a href="galeria.html">Volver a galería</a>
+
+            </div>
+
+
+            <div class="related-publications-grid" id="related-publications-grid">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <nav class="bottom-navigation">
+
+        <a href="../index.html">Inicio</a>
+
+        <a href="galeria.html">Galería</a>
+
+        <a href="registro-evento.html">Publicar</a>
+
+        <a href="perfil.html">Perfil</a>
+
+    </nav>
+
+    <footer class="footer">
+
+        <p>&copy; 2026 Nicole Alvarez. Todos los derechos reservados.</p>
+
+    </footer>
+    <script src="../js/main.js"></script>
+    <script src="../js/publicacion.js"></script>
+</body>
+
+</html>

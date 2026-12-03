@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear publicación | CYPHER</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+    
+        <nav class="navigation">
+            <a href="../index.html">Inicio</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="../index.html#map">Mapa</a>
+        </nav>
+    
+        <div class="logo">
+            <h1>CYPHER</h1>
+        </div>
+
+        <div class="header-actions">
+
+            <div class="publish-menu">
+        
+                <button class="publish-button" type="button"
+                        aria-expanded="false">
+                    + Publicar
+                </button>
+        
+                <div class="publish-dropdown">
+        
+                    <a href="registro-evento.html">
+                        <span>+</span>
+                        Publicar evento
+                    </a>
+        
+                    <a href="publicar.html">
+                        <span>+</span>
+                        Compartir fotografía
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+            <div class="user-access">
+                <a href="cuenta.html">Iniciar sesión</a>
+            </div>
+        
+        </div>
+    
+    </header>
+
+    <main class="publish-page">
+
+        <section class="publish-container">
+
+            <h1>CREAR PUBLICACIÓN</h1>
+            <p>Comparte tus momentos dentro de la cultura Breaking.</p>
+
+            <form id="publish-form">
+
+                <div class="publish-image-container">
+                    <label for="publish-image">Selecciona una fotografía</label>
+                    <input
+                        type="file"
+                        id="publish-image"
+                        accept="image/*"
+                        required
+                    >
+
+                    <img
+                        id="image-preview"
+                        alt="Vista previa de la fotografía"
+                        style="display: none;"
+                    >
+                </div>
+
+                <div class="publish-field">
+                    <label for="publish-description">Descripción</label>
+                    <textarea
+                        id="publish-description"
+                        placeholder="Cuéntanos qué está pasando..."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="publish-field">
+                    <label for="publish-location">Ubicación</label>
+                    <input
+                        type="text"
+                        id="publish-location"
+                        placeholder="Ej. Plaza San Francisco"
+                        required
+                    >
+                </div>
+
+                <div class="publish-field">
+                    <label for="publish-zone">Zona</label>
+                    <select id="publish-zone" required>
+                        <option value="">Selecciona una zona</option>
+                        <option value="Centro">Centro</option>
+                        <option value="Zona Sur">Zona Sur</option>
+                        <option value="El Alto">El Alto</option>
+                        <option value="Miraflores">Miraflores</option>
+                        <option value="Otros sectores">Otros sectores</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="publish-submit">
+                    PUBLICAR
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>&copy; 2026 Nicole Alvarez. Todos los derechos reservados.</p>
+
+    </footer>
+    
+    <script src="../js/main.js"></script>
+    <script src="../js/publicar.js"></script>
+
+</body>
+</html>

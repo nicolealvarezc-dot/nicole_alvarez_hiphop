@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Acceso de usuario | CYPHER</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+
+        <!-- Botón hamburguesa -->
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+    
+        <!-- Navegación -->
+        <nav class="navigation">
+            <a href="../index.html">Inicio</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="../index.html#map">Mapa</a>
+        </nav>
+    
+        <!-- Logo -->
+        <div class="logo">
+            <h1>CYPHER</h1>
+        </div>
+    
+        <!-- Acceso a cuenta -->
+        <div class="header-actions">
+
+            <div class="publish-menu">
+        
+                <button class="publish-button" type="button"
+                        aria-expanded="false">
+                    + Publicar
+                </button>
+        
+                <div class="publish-dropdown">
+        
+                    <a href="registro-evento.html">
+                        <span>+</span>
+                        Publicar evento
+                    </a>
+        
+                    <a href="publicar.html">
+                        <span>+</span>
+                        Compartir fotografía
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+            <div class="user-access">
+                <a href="cuenta.html">Iniciar sesión</a>
+            </div>
+        
+        </div>
+    
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="account-container">
+
+
+        <!-- INICIO DE SESIÓN -->
+        <section class="login-section">
+
+            <h2>INICIAR SESIÓN</h2>
+
+            <p>
+                Bienvenido nuevamente a CYPHER.
+            </p>
+
+
+            <form class="login-form">
+
+                <div class="form-group">
+
+                    <label for="login-user">
+                        Usuario o correo electrónico
+                    </label>
+
+                    <input
+                        type="text"
+                        id="login-user"
+                        name="login-user"
+                        placeholder="Ingresa tu usuario"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="login-password">
+                        Contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="login-password"
+                        name="login-password"
+                        placeholder="Ingresa tu contraseña"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit" class="submit-button">
+                    INICIAR SESIÓN
+                </button>
+
+
+            </form>
+
+
+            <p class="account-switch">
+                ¿No tienes una cuenta?
+
+                <a href="#registro">
+                    Regístrate aquí
+                </a>
+            </p>
+
+        </section>
+
+
+        <!-- REGISTRO DE USUARIO -->
+        <section class="register-section" id="registro">
+
+            <h2>CREAR CUENTA</h2>
+
+            <p>
+                Únete a la comunidad Breaking de La Paz.
+            </p>
+
+
+            <form class="register-form">
+
+
+                <!-- NOMBRE -->
+                <div class="form-group">
+
+                    <label for="register-name">
+                        Nombre completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="register-name"
+                        name="register-name"
+                        placeholder="Tu nombre"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- USUARIO -->
+                <div class="form-group">
+
+                    <label for="register-username">
+                        Nombre de usuario
+                    </label>
+
+                    <input
+                        type="text"
+                        id="register-username"
+                        name="register-username"
+                        placeholder="@usuario"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CORREO -->
+                <div class="form-group">
+
+                    <label for="register-email">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="register-email"
+                        name="register-email"
+                        placeholder="correo@ejemplo.com"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CONTRASEÑA -->
+                <div class="form-group">
+
+                    <label for="register-password">
+                        Contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="register-password"
+                        name="register-password"
+                        placeholder="Crea una contraseña"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- ESPECIALIDAD -->
+                <div class="form-group">
+
+                    <label for="register-specialty">
+                        Especialidad
+                    </label>
+
+                    <select
+                        id="register-specialty"
+                        name="register-specialty"
+                        required
+                    >
+
+                        <option value="">
+                            Selecciona una opción
+                        </option>
+
+                        <option value="B-Boy">B-Boy</option>
+
+                        <option value="B-Girl">B-Girl</option>
+
+                        <option value="Organizador">Organizador</option>
+
+                        <option value="Aficionado">Aficionado</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ZONA -->
+                <div class="form-group">
+
+                    <label for="register-zone">
+                        Zona
+                    </label>
+
+                    <select
+                        id="register-zone"
+                        name="register-zone"
+                        required
+                    >
+
+                        <option value="">
+                            Selecciona tu zona
+                        </option>
+
+                        <option value="Centro">Centro</option>
+
+                        <option value="Zona Sur">Zona Sur</option>
+
+                        <option value="El Alto">El Alto</option>
+
+                        <option value="Miraflores">Miraflores</option>
+
+                        <option value="Otros sectores">Otros sectores</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- BOTÓN -->
+                <button type="submit" class="submit-button">
+                    REGISTRARSE
+                </button>
+
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <p>&copy; 2026 Nicole Alvarez. Todos los derechos reservados.</p>
+
+    </footer>
+    <script src="../js/main.js"></script>
+    <script src="../js/auth.js"></script>
+</body>
+
+</html>

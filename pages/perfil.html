@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil de usuario | CYPHER</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+    
+
+        <nav class="navigation">
+            <a href="../index.html">Inicio</a>
+            <a href="/pages/eventos.html">Eventos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="../index.html#map">Mapa</a>
+        </nav>
+    
+
+        <div class="logo">
+            <h1>CYPHER</h1>
+        </div>
+
+        <div class="header-actions">
+
+            <div class="publish-menu">
+        
+                <button class="publish-button" type="button"
+                        aria-expanded="false">
+                    + Publicar
+                </button>
+        
+                <div class="publish-dropdown">
+        
+                    <a href="registro-evento.html">
+                        <span>+</span>
+                        Publicar evento
+                    </a>
+        
+                    <a href="publicar.html">
+                        <span>+</span>
+                        Compartir fotografía
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+            <div class="user-access">
+                <a href="./cuenta.html">Iniciar sesión</a>
+            </div>
+        
+        </div>
+    
+    </header>
+
+
+    <main>
+
+        <section class="profile-container">
+
+
+            <aside class="profile-sidebar">
+
+
+                <div class="profile-information">
+
+                    <img
+                        src="../assets/images/perfil1.PNG"
+                        alt="Fotografía de perfil del usuario"
+                        class="profile-photo"
+                        id="profile-photo"
+                    >
+
+                    <h2 id="profile-name">KEVO</h2>
+
+                    <p class="profile-username" id="profile-username">
+                        @kevo_bboy
+                    </p>
+
+                    <p class="profile-specialty" id="profile-specialty">
+                        B-Boy
+                    </p>
+
+                    <p class="profile-biography" id="profile-biography">
+                        Apasionado por la cultura Breaking.
+                        Compartiendo el movimiento y la cultura
+                        urbana en La Paz.
+                    </p>
+
+
+                    <div class="profile-location">
+                        <span>UBICACIÓN</span>
+                        <p id="profile-location">Centro, La Paz - Bolivia</p>
+                    </div>
+
+
+
+                    <div class="profile-statistics">
+
+                        <div class="profile-stat">
+                            <strong id="profile-post-count">0</strong>
+                            <span>Publicaciones</span>
+                        </div>
+
+                        <div class="profile-stat">
+                            <strong id="profile-event-count">0</strong>
+                            <span>Eventos</span>
+                        </div>
+
+                    </div>
+
+                    <div class="profile-actions">
+
+                        <button
+                            type="button"
+                            class="profile-button"
+                            id="edit-profile-button"
+                        >
+                            EDITAR PERFIL
+                        </button>
+
+                        <a href="galeria.html" class="profile-button">
+                            VER GALERÍA
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <section class="profile-events">
+
+                    <h3>MIS EVENTOS</h3>
+
+                    <div class="profile-events-container" id="profile-events-container">
+                        <!-- Los eventos del usuario se cargarán con JavaScript -->
+                    </div>
+
+                </section>
+
+                <div class="edit-profile-modal" id="edit-profile-modal">
+
+                    <div class="edit-profile-content">
+
+                        <h2>EDITAR PERFIL</h2>
+
+                        <form id="edit-profile-form">
+
+                            <label for="edit-name">Nombre</label>
+                            <input type="text" id="edit-name" required>
+
+                            <label for="edit-username">Nombre de usuario</label>
+                            <input type="text" id="edit-username" required>
+
+                            <label for="edit-specialty">Especialidad</label>
+                            <select id="edit-specialty">
+                                <option value="B-Boy">B-Boy</option>
+                                <option value="B-Girl">B-Girl</option>
+                                <option value="Crew">Crew</option>
+                                <option value="Organizador/a">Organizador/a</option>
+                            </select>
+
+                            <label for="edit-biography">Biografía</label>
+                            <textarea id="edit-biography" rows="4"></textarea>
+
+                            <label for="edit-location">Ubicación</label>
+                            <input type="text" id="edit-location">
+
+                            <label for="edit-photo">Fotografía de perfil</label>
+                            <input type="file" id="edit-photo" accept="image/*">
+
+                            <div class="edit-profile-buttons">
+                                <button type="submit">GUARDAR CAMBIOS</button>
+                                <button type="button" id="cancel-edit">CANCELAR</button>
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+
+            </aside>
+
+
+            <section class="profile-publications">
+
+
+                <div class="section-header">
+
+                    <h2>MIS PUBLICACIONES</h2>
+
+                    <a href="galeria.html">Ver todas</a>
+
+                </div>
+
+                <div class="profile-gallery" id="profile-gallery"></div>
+
+                </div>
+
+            </section>
+
+
+        </section>
+
+    </main>
+
+
+    <nav class="bottom-navigation">
+
+        <a href="../index.html">Inicio</a>
+
+        <a href="galeria.html">Galería</a>
+
+        <a href="registro-evento.html">Publicar</a>
+
+        <a href="perfil.html">Perfil</a>
+
+    </nav>
+
+
+    <footer class="footer">
+
+        <p>&copy; 2026 Nicole Alvarez. Todos los derechos reservados.</p>
+
+    </footer>
+    <script src="../js/main.js"></script>
+    <script src="../js/perfil.js"></script>
+</body>
+
+</html>

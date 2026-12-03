@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galería | CYPHER</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+
+    <header class="header">
+
+
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+    
+
+        <nav class="navigation">
+            <a href="../index.html">Inicio</a>
+            <a href="/pages/eventos.html">Eventos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="../index.html#map">Mapa</a>
+        </nav>
+    
+
+        <div class="logo">
+            <h1>CYPHER</h1>
+        </div>
+    
+ 
+        <div class="header-actions">
+
+            <div class="publish-menu">
+        
+                <button class="publish-button" type="button"
+                        aria-expanded="false">
+                    + Publicar
+                </button>
+        
+                <div class="publish-dropdown">
+        
+                    <a href="registro-evento.html">
+                        <span>+</span>
+                        Publicar evento
+                    </a>
+        
+                    <a href="publicar.html">
+                        <span>+</span>
+                        Compartir fotografía
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+            <div class="user-access">
+                <a href="cuenta.html">Iniciar sesión</a>
+            </div>
+        
+        </div>
+    
+    </header>
+
+
+  
+    <main>
+
+    
+        <section class="gallery-header">
+
+            <p class="section-label">CYPHER / GALERÍA</p>
+
+            <h2>MEMORIAS DE LA COMUNIDAD</h2>
+
+            <p>
+                Capturamos momentos, compartimos experiencias
+                y documentamos la cultura Breaking en La Paz.
+            </p>
+
+        </section>
+
+
+
+        <section class="gallery-filters">
+
+            <form class="gallery-search">
+
+                <input
+                    type="search"
+                    id="gallery-search-input"
+                    placeholder="Buscar publicaciones..."
+                    aria-label="Buscar publicaciones"
+                >
+
+                <button type="submit">Buscar</button>
+
+            </form>
+
+
+            
+        <div class="zone-filters">
+
+            <button type="button" class="filter-button active" data-filter="todas">
+                Todas
+            </button>
+
+            <button type="button" class="filter-button" data-filter="centro">
+                Centro
+            </button>
+
+            <button type="button" class="filter-button" data-filter="sur">
+                Zona Sur
+            </button>
+
+            <button type="button" class="filter-button" data-filter="alto">
+                El Alto
+            </button>
+
+            <button type="button" class="filter-button" data-filter="miraflores">
+                Miraflores
+            </button>
+
+            <button type="button" class="filter-button" data-filter="otros">
+                Otros sectores
+            </button>
+
+        </div>
+
+
+        </section>
+
+
+        <section class="gallery-section">
+
+            <div class="section-header">
+
+                <h2>PUBLICACIONES RECIENTES</h2>
+
+                <p>Momentos de nuestra escena.</p>
+
+            </div>
+
+            <div class="gallery-grid" id="gallery-grid">
+
+                <p id="gallery-empty-message" style="display:none;">
+                    No se encontraron publicaciones.
+                </p>
+            
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <nav class="bottom-navigation">
+
+        <a href="../index.html">Inicio</a>
+
+        <a href="galeria.html">Galería</a>
+
+        <a href="registro-evento.html">Publicar</a>
+
+        <a href="perfil.html">Perfil</a>
+
+    </nav>
+
+
+
+    <footer class="footer">
+
+        <p> &copy; 2026 Nicole Alvarez. Todos los derechos reservados.</p>
+
+    </footer>
+    <script src="../js/main.js"></script>
+    <script src="../js/galeria.js"></script>
+</body>
+
+</html>

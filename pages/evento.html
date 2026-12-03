@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Evento | CYPHER</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+</head>
+
+<body>
+
+
+    <header class="header">
+
+    
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+    
+
+        <nav class="navigation">
+            <a href="../index.html">Inicio</a>
+            <a href="/pages/eventos.html">Eventos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="../index.html#map">Mapa</a>
+        </nav>
+    
+        <div class="logo">
+            <h1>CYPHER</h1>
+        </div>
+    
+        <!-- Acceso a cuenta -->
+        <div class="header-actions">
+
+            <div class="publish-menu">
+        
+                <button class="publish-button" type="button"
+                        aria-expanded="false">
+                    + Publicar
+                </button>
+        
+                <div class="publish-dropdown">
+        
+                    <a href="registro-evento.html">
+                        <span>+</span>
+                        Publicar evento
+                    </a>
+        
+                    <a href="publicar.html">
+                        <span>+</span>
+                        Compartir fotografía
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+            <div class="user-access">
+                <a href="cuenta.html">Iniciar sesión</a>
+            </div>
+        
+        </div>
+    
+    </header>
+
+
+    <main>
+
+        <!-- INFORMACIÓN PRINCIPAL DEL EVENTO -->
+        <section class="event-detail">
+
+            <div class="event-detail-image">
+                <img id="event-main-image" src="" alt="">
+
+            </div>
+            
+            <div class="event-detail-information">
+
+                <span class="event-category" id="event-category"></span>
+
+                <h2 id="event-name"></h2>
+
+                <p class="event-subtitle" id="event-subtitle"></p>
+
+                <div class="event-data">
+
+                    <div class="event-data-item">
+                        <h3>FECHA</h3>
+                        <p id="event-date"></p>
+                    </div>
+
+                    <div class="event-data-item">
+                        <h3>HORARIO</h3>
+                        <p id="event-schedule"></p>
+                    </div>
+
+                    <div class="event-data-item">
+                        <h3>UBICACIÓN</h3>
+                        <p id="event-location"></p>
+                    </div>
+
+                    <div class="event-data-item">
+                        <h3>ZONA</h3>
+                        <p id="event-zone"></p>
+                    </div>
+
+                </div>
+
+                <div class="event-description">
+                    <h3>SOBRE EL EVENTO</h3>
+                    <p id="event-description"></p>
+                </div>
+
+                <div class="event-organizer">
+
+                    <h3>ORGANIZADO POR</h3>
+
+                    <div class="organizer-information">
+
+                        <img id="organizer-photo" src="" alt="">
+
+                        <div>
+                            <p id="organizer-name"></p>
+                            <span id="organizer-username"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <a href="eventos.html" class="back-button">
+                    VOLVER A EVENTOS
+                </a>
+
+            </div>
+
+
+        </section>
+
+        <section class="event-location">
+
+            <h2>¿DÓNDE OCURRE?</h2>
+
+            <div class="event-location-map">
+
+                <!-- Aquí incorporaremos el mapa interactivo -->
+
+                <div id="event-map"></div>
+
+            </div>
+
+            <p>Plaza San Francisco, Centro, La Paz - Bolivia</p>
+
+        </section>
+
+        <section class="event-gallery">
+
+            <div class="section-header">
+
+                <h2>MEMORIAS DEL EVENTO</h2>
+
+                <a href="galeria.html">Ver galería completa</a>
+
+            </div>
+            
+            <div class="event-gallery-container" id="event-gallery-container">
+                <!-- Las fotografías se cargarán desde eventos.json -->
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+    <nav class="bottom-navigation">
+
+        <a href="../index.html">Inicio</a>
+
+        <a href="galeria.html">Galería</a>
+
+        <a href="registro-evento.html">Publicar</a>
+
+        <a href="perfil.html">Perfil</a>
+
+    </nav>
+
+    <footer class="footer">
+
+        <p> &copy; 2026 Nicole Alvarez. Todos los derechos reservados.</p>
+
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <script src="../js/evento.js"></script>
+
+</body>
+
+</html>

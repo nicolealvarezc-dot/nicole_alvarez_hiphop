@@ -1,0 +1,69 @@
+
+[
+    {
+        "id": 1,
+        "nombre": "Breaking en la Plaza",
+        "categoria": "BATALLA",
+        "subtitulo": "Un encuentro para celebrar la cultura Breaking.",
+        "organizador": "Alex",
+        "usuarioOrganizador": "@alex_bboy",
+        "fotoOrganizador": "assets/images/perfil2.PNG",
+        "descripcion": "Un espacio dedicado a la cultura Breaking, donde B-Boys y B-Girls podrán demostrar sus habilidades, compartir experiencias y conectar con otros bailarines de la escena.",
+        "fecha": "15 de diciembre de 2026",
+        "horario": "15:00 - 20:00",
+        "ubicacion": "Plaza San Francisco, La Paz",
+        "zona": "Centro",
+        "latitud": -16.4955,
+        "longitud": -68.1336,
+        "imagen": "assets/images/evento1.jpg",
+        "galeria": [
+            "assets/images/memoria1.jpg",
+            "assets/images/memoria2.jpg",
+            "assets/images/memoria3.jpg"
+        ]
+    },
+    {
+        "id": 2,
+        "nombre": "Urban Battle",
+        "categoria": "COMPETENCIA",
+        "subtitulo": "Una competencia abierta a B-Boys y B-Girls.",
+        "organizador": "Urban Dance",
+        "usuarioOrganizador": "@urbandance",
+        "fotoOrganizador": "assets/images/perfil3.PNG",
+        "descripcion": "Una competencia de Breaking para demostrar habilidades, compartir estilos y disfrutar de la cultura urbana.",
+        "fecha": "20 de diciembre de 2026",
+        "horario": "16:00 - 21:00",
+        "ubicacion": "El Alto, La Paz",
+        "zona": "El Alto",
+        "latitud": -16.5040,
+        "longitud": -68.1630,
+        "imagen": "assets/images/evento2.jpg",
+        "galeria": [
+            "assets/images/memoria2.jpg",
+            "assets/images/memoria3.jpg",
+            "assets/images/memoria1.jpg"
+        ]
+    },
+    {
+        "id": 3,
+        "nombre": "Cypher Session",
+        "categoria": "CYPHER",
+        "subtitulo": "Una sesión de baile, música y comunidad.",
+        "organizador": "Breaking Bolivia",
+        "usuarioOrganizador": "@breakingbolivia",
+        "fotoOrganizador": "assets/images/perfil4.PNG",
+        "descripcion": "Un espacio para compartir movimientos, improvisar, intercambiar conocimientos y conectar con la comunidad Breaking.",
+        "fecha": "10 de enero de 2027",
+        "horario": "15:00 - 19:00",
+        "ubicacion": "Miraflores, La Paz",
+        "zona": "Miraflores",
+        "latitud": -16.4980,
+        "longitud": -68.1190,
+        "imagen": "assets/images/evento3.jpg",
+        "galeria": [
+            "assets/images/memoria3.jpg",
+            "assets/images/memoria1.jpg",
+            "assets/images/memoria2.jpg"
+        ]
+    }
+]

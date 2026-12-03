@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "nombre": "KEVO",
+        "usuario": "@kevo_bboy",
+        "correo": "kevo@cypher.com",
+        "contrasena": "123456",
+        "especialidad": "B-Boy",
+        "zona": "Centro",
+        "descripcion": "Apasionado por la cultura Breaking. Compartiendo el movimiento y la cultura urbana en La Paz.",
+        "foto": "assets/images/perfil1.PNG"
+    },
+    {
+        "id": 2,
+        "nombre": "Alex",
+        "usuario": "@alex_bboy",
+        "correo": "alex@cypher.com",
+        "contrasena": "123456",
+        "especialidad": "B-Boy",
+        "zona": "Centro",
+        "descripcion": "Compartiendo movimientos y experiencias con la comunidad Breaking.",
+        "foto": "assets/images/perfil2.PNG"
+    },
+    {
+        "id": 3,
+        "nombre": "Luna",
+        "usuario": "@bgirl_luna",
+        "correo": "luna@cypher.com",
+        "contrasena": "123456",
+        "especialidad": "B-Girl",
+        "zona": "Zona Sur",
+        "descripcion": "Compartiendo mi pasión por el Breaking.",
+        "foto": "assets/images/perfil3.PNG"
+    },
+    {
+        "id": 4,
+        "nombre": "Urban Dance",
+        "usuario": "@urban_dance",
+        "correo": "urban@cypher.com",
+        "contrasena": "123456",
+        "especialidad": "Comunidad",
+        "zona": "El Alto",
+        "descripcion": "Un espacio para conectar con la cultura urbana.",
+        "foto": "assets/images/perfil4.PNG"
+    }
+]

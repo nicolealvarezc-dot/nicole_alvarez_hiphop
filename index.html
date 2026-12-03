@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CYPHER | Breaking Culture La Paz</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <button class="menu-toggle"
+                aria-label="Abrir menú"
+                aria-expanded="false">
+            ☰
+        </button>
+    
+        <nav class="navigation">
+            <a href="index.html">Inicio</a>
+            <a href="pages/eventos.html">Eventos</a>
+            <a href="pages/galeria.html">Galería</a>
+            <a href="#map">Mapa</a>
+        </nav>
+    
+        <div class="logo">
+            <h1>CYPHER</h1>
+        </div>
+    
+        <div class="header-actions">
+    
+            <div class="publish-menu">
+                <button class="publish-button"
+                        type="button"
+                        aria-expanded="false">
+                    + Publicar
+                </button>
+    
+                <div class="publish-dropdown">
+                    <a href="pages/registro-evento.html">
+                        Publicar evento
+                    </a>
+    
+                    <a href="pages/publicar.html">
+                        Compartir fotografía
+                    </a>
+                </div>
+            </div>
+    
+            <div class="user-access">
+                <a href="pages/cuenta.html">Iniciar sesión</a>
+            </div>
+    
+        </div>
+    
+    </header>
+
+
+
+    <main>
+
+
+
+        <section class="events-section">
+
+            <div class="section-header">
+
+                <h2>¡EVENTOS HOY!</h2>
+
+                <a href="pages/eventos.html">Ver todos los eventos</a>
+
+            </div>
+
+            <div class="events-carousel">
+
+
+    <button class="carousel-arrow carousel-prev"
+            type="button"
+            aria-label="Eventos anteriores">
+        &#10094;
+    </button>
+
+
+    <div class="events-container" id="events-container">
+        <!-- Los eventos se cargarán desde eventos.json -->
+    </div>
+
+
+    <button class="carousel-arrow carousel-next"
+            type="button"
+            aria-label="Eventos siguientes">
+        &#10095;
+    </button>
+
+</div>
+
+        </section>
+
+        
+        <section class="map-section">
+
+            <div class="section-header">
+                <h2>MAPA DE EVENTOS</h2>
+                <p>Descubre dónde está ocurriendo el movimiento.</p>
+            </div>
+
+            <div id="map"></div>
+
+            <div class="map-legend">
+
+                <h3>ZONAS</h3>
+
+                <ul>
+                    <li><button class="zone-button" data-zone="Centro">Centro</button></li>
+                    <li><button class="zone-button" data-zone="Zona Sur">Zona Sur</button></li>
+                    <li><button class="zone-button" data-zone="El Alto">El Alto</button></li>
+                    <li><button class="zone-button" data-zone="Miraflores">Miraflores</button></li>
+                    <li><button class="zone-button" data-zone="Otros sectores">Otros sectores</button></li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section class="memories-section">
+
+            <div class="section-header">
+                <h2>MEMORIAS DE LA COMUNIDAD</h2>
+                <a href="pages/galeria.html">Ver más →</a>
+            </div>
+
+            <div class="memories-container" id="memories-container">
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="bottom-navigation">
+
+        <a href="index.html">Inicio</a>
+
+        <a href="pages/galeria.html">Galería</a>
+
+        <a href="pages/registro-evento.html">Publicar</a>
+
+        <a href="pages/perfil.html">Perfil</a>
+
+    </nav>
+
+    <footer class="footer">
+
+        <p> &copy; 2026 Nicole Alvarez. Todos los derechos reservados.</p>
+
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/eventos.js"></script>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/mapa.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registrar evento | CYPHER</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+</head>
+
+<body>
+
+
+    <header class="header">
+
+   
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+    
+ 
+        <nav class="navigation">
+            <a href="../index.html">Inicio</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="../index.html#map">Mapa</a>
+        </nav>
+    
+
+        <div class="logo">
+            <h1>CYPHER</h1>
+        </div>
+    
+
+        <div class="header-actions">
+
+            <div class="publish-menu">
+        
+                <button class="publish-button" type="button"
+                        aria-expanded="false">
+                    + Publicar
+                </button>
+        
+                <div class="publish-dropdown">
+        
+                    <a href="registro-evento.html">
+                        <span>+</span>
+                        Publicar evento
+                    </a>
+        
+                    <a href="publicar.html">
+                        <span>+</span>
+                        Compartir fotografía
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+            <div class="user-access">
+                <a href="cuenta.html">Iniciar sesión</a>
+            </div>
+        
+        </div>
+    
+    </header>
+
+
+    <main>
+
+        <section class="event-registration">
+
+            <h2>REGISTRA TU EVENTO</h2>
+
+            <p class="registration-description">
+                Comparte tu evento con la comunidad Breaking
+                de La Paz.
+            </p>
+
+
+            <div class="registration-container">
+
+                <div class="event-upload">
+
+                    <h3>IMAGEN DEL EVENTO</h3>
+
+                    <label for="event-image" class="upload-area">
+
+                        <img
+                            src="../assets/images/upload-placeholder.jpg"
+                            alt="Vista previa de la imagen del evento"
+                        >
+
+                        <span>Seleccionar imagen</span>
+
+                    </label>
+
+                    <input
+                        type="file"
+                        id="event-image"
+                        name="event-image"
+                        accept="image/*"
+                    >
+
+                </div>
+
+
+                <form class="event-form">
+
+
+                    <div class="form-group">
+
+                        <label for="event-name">
+                            Nombre del evento
+                        </label>
+
+                        <input
+                            type="text"
+                            id="event-name"
+                            name="event-name"
+                            placeholder="Nombre del evento"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="event-category">
+                            Categoría
+                        </label>
+
+                        <select
+                            id="event-category"
+                            name="event-category"
+                            required
+                        >
+
+                            <option value="">
+                                Seleccionar categoría
+                            </option>
+
+                            <option value="batalla">Batalla</option>
+
+                            <option value="cypher">Cypher</option>
+
+                            <option value="exhibicion">Exhibición</option>
+
+                            <option value="taller">Taller</option>
+
+                            <option value="encuentro">Encuentro</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="event-description">
+                            Descripción
+                        </label>
+
+                        <textarea
+                            id="event-description"
+                            name="event-description"
+                            placeholder="Describe tu evento..."
+                            rows="4"
+                            required
+                        ></textarea>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="event-date">
+                            Fecha del evento
+                        </label>
+
+                        <input
+                            type="date"
+                            id="event-date"
+                            name="event-date"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="event-time">
+                            Hora del evento
+                        </label>
+
+                        <input
+                            type="time"
+                            id="event-time"
+                            name="event-time"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="event-zone">
+                            Zona
+                        </label>
+
+                        <select
+                            id="event-zone"
+                            name="event-zone"
+                            required
+                        >
+
+                            <option value="">
+                                Seleccionar zona
+                            </option>
+
+                            <option value="Centro">Centro</option>
+                            <option value="Zona Sur">Zona Sur</option>
+                            <option value="El Alto">El Alto</option>
+                            <option value="Miraflores">Miraflores</option>
+                            <option value="Otros sectores">Otros sectores</option>
+
+                        </select>
+
+                    </div>
+                    
+                    <div class="form-group">
+
+                        <label for="event-location">
+                            Ubicación
+                        </label>
+
+                        <input
+                            type="text"
+                            id="event-location"
+                            name="event-location"
+                            placeholder="Ej. Plaza San Francisco"
+                            required
+                        >
+
+                        <p class="map-instruction">
+                            Selecciona en el mapa el lugar donde se realizará tu evento.
+                        </p>
+
+                        <div id="event-location-map"></div>
+
+                        <p id="selected-coordinates">
+                            Aún no has seleccionado una ubicación.
+                        </p>
+
+                        <input type="hidden" id="event-latitude" name="event-latitude">
+                        <input type="hidden" id="event-longitude" name="event-longitude">
+
+                    </div>
+                    
+                    <div class="form-group">
+
+                        <label for="event-organizer">
+                            Organizador
+                        </label>
+
+                        <input
+                            type="text"
+                            id="event-organizer"
+                            name="event-organizer"
+                            placeholder="Nombre del organizador"
+                            required
+                        >
+
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        PUBLICAR EVENTO
+                    </button>
+
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <nav class="bottom-navigation">
+
+        <a href="../index.html">Inicio</a>
+
+        <a href="galeria.html">Galería</a>
+
+        <a href="registro-evento.html">Publicar</a>
+
+        <a href="perfil.html">Perfil</a>
+
+    </nav>
+
+
+    <footer class="footer">
+
+        <p>&copy; 2026 Nicole Alvarez. Todos los derechos reservados.</p>
+
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <script src="../js/registro-evento.js"></script>
+</body>
+
+</html>
